@@ -1,0 +1,21 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1754633844
+icon.webp::CompressedTexture2D/CompressedTexture2D::27118964165343846::1744411898::1754186938::1::::<><><>0<>0<>2765b228073266418cb0e013965e5088<>res://.godot/imported/icon.webp-e94f9a68b0f625a567a797079e4d325f.ctex::
+Main.cs::CSharpScript/CSharpScript::5195916153426882604::1754436387::0::1::::<>Node3D<><>0<>0<><>::
+main.tscn::PackedScene::2055648159338237287::1754512788::0::1::::<><><>0<>0<><>::uid://cga68k1sqf3cq::::res://Main.cs<>uid://cnowit8xkm5qo::::res://player.tscn<>uid://c8p25lt58sc1o::::res://mob.tscn<>uid://cyxhh7ddkn62q::::res://fonts/Montserrat-Medium.ttf
+Mob.cs::CSharpScript/CSharpScript::8042407530088100601::1754434290::0::1::::<>CharacterBody3D<><>0<>0<><>::
+mob.tscn::PackedScene::7121732414890016810::1754438598::0::1::::<><><>0<>0<><>::uid://bicorb7we351t::::res://art/mob.glb<>uid://dmt2johutuom0::::res://Mob.cs
+Player.cs::CSharpScript/CSharpScript::5903200415752372805::1754437466::0::1::::<>CharacterBody3D<><>0<>0<><>::
+player.tscn::PackedScene::5715548733410644806::1754443999::0::1::::<><><>0<>0<><>::uid://d0ypm0v45pwdv::::res://art/player.glb<>uid://cqds33yxqvhe0::::res://Player.cs
+::res://art/::1754186940
+body.tres::StandardMaterial3D/StandardMaterial3D::-1::1744411898::0::1::::<><><>0<>0<><>::
+eye.tres::StandardMaterial3D/StandardMaterial3D::-1::1744411898::0::1::::<><><>0<>0<><>::
+House In a Forest Loop.ogg::AudioStreamOggVorbis/AudioStreamOggVorbis::6912470962729766485::1744411898::1754186938::1::::<><><>0<>0<>ca11219f684f6cd2af90d4e6cdaead58<>res://.godot/imported/House In a Forest Loop.ogg-1a6a72ae843ad792b7039931227e8d50.oggvorbisstr::
+mob.glb::PackedScene/PackedScene::2952940687663745631::1744411898::1754186940::1::::<><><>0<>0<>a780a1250ec97030b0168a6a0460c3f3<>res://.godot/imported/mob.glb-3afb43c03b9d1598b6af5154e2543eac.scn::
+mob_body.tres::StandardMaterial3D/StandardMaterial3D::-1::1744411898::0::1::::<><><>0<>0<><>::
+mob_eye.tres::StandardMaterial3D/StandardMaterial3D::-1::1744411898::0::1::::<><><>0<>0<><>::
+player.glb::PackedScene/PackedScene::8964461739428881931::1744411898::1754186940::1::::<><><>0<>0<>888faf6ae4281eadd09c6bedcc72b9b7<>res://.godot/imported/player.glb-08dcfb373480a049995065542e37637b.scn::
+pupil.tres::StandardMaterial3D/StandardMaterial3D::-1::1744411898::0::1::::<><><>0<>0<><>::
+::res://fonts/::1754186938
+LICENSE.txt::TextFile/TextFile::-1::1744411898::0::1::::<><><>0<>0<><>::
+Montserrat-Medium.ttf::FontFile/FontFile::6505293508080888906::1744411898::1754186938::1::::<><><>0<>0<>07233739ee8ed56ec1cb0f04a4ff2983<>res://.godot/imported/Montserrat-Medium.ttf-e832861e4ad4110e172112dc430c04b0.fontdata::
